@@ -1,5 +1,6 @@
 {
-  "name": "my-expo-starter",
+  "name": "card-match-game",
+  "description": "Memory card matching game built with React Native and Expo",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {

@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "my-expo-starter",
-    "slug": "my-expo-starter",
+    "name": "Card Match Game",
+    "slug": "card-match-game",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -11,6 +11,7 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.noumanthedev.cardmatchgame",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -39,6 +40,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e0020a8d-6448-497c-b7dd-690e1848d3be"
+      }
     }
   }
 }
