@@ -1,8 +1,16 @@
-# Welcome to your Expo app 👋
+# CS 512 Mobile App Development Project
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This repository contains a simple Expo mobile application built for the CS 512 Mobile App Development course. The app demonstrates Expo, React Native, and a straightforward matching app implementation without any advanced game complexity.
 
-## Get started
+## Features
+
+- Built with Expo and React Native
+- Uses Expo Router for app navigation
+- Supports Android and web development
+- Includes splash screen and adaptive Android icon support
+- TypeScript-based configuration
+
+## Setup
 
 1. Install dependencies
 
@@ -16,41 +24,65 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. Open the app on a device or emulator from the Expo CLI menu.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Development commands
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Start Android
 
-## Get a fresh project
+  ```bash
+  npm run android
+  ```
 
-When you're ready, run:
+- Start iOS
 
-```bash
-npm run reset-project
-```
+  ```bash
+  npm run ios
+  ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- Start web
 
-### Other setup steps
+  ```bash
+  npm run web
+  ```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- Lint project
 
-## Learn more
+  ```bash
+  npm run lint
+  ```
 
-To learn more about developing your project with Expo, look at the following resources:
+## Project structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- `app/` – main app routes and screens
+- `components/` – reusable UI components
+- `constants/` – theme values and shared constants
+- `hooks/` – custom hooks
+- `assets/` – images and splash assets
 
-## Join the community
+## Build Android APK
 
-Join our community of developers creating universal apps.
+1. Install EAS CLI
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+   ```bash
+   npm install --global eas-cli
+   ```
+
+2. Log in to Expo
+
+   ```bash
+   eas login
+   ```
+
+3. Build Android APK
+
+   ```bash
+   eas build --platform android --profile preview
+   ```
+
+4. Download the APK from the URL provided after the build completes.
+
+## Notes
+
+- Update the `android.package` field in `app.json` with a unique package identifier before building.
+- This project is intended as a CS 512 coursework submission and demonstrates a small, interactive mobile app.
